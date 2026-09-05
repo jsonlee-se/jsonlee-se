@@ -8,7 +8,7 @@ I’ve moved my projects, experiments, and active development over to GitLab.
 
 <div align="center">
 
-## **→ [github.com → gitlab.com](YOUR_GITLAB_URL)**
+## **→ [github.com → gitlab.com](https://gitlab.com/jsonlee-se)**
 
 **This profile is now mostly an archive.**
 
