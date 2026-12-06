@@ -1,4 +1,4 @@
-# Hey, I'm Jayson 👋
+# Hey, I'm Jayson-Lee or json for short :) 👋
 
 Software developer, creative enthusiast, and curious about a little bit of everything.
 
