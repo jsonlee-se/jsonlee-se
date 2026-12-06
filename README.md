@@ -1,34 +1,33 @@
-# 👋 Hey, I'm Jayson
+# Hey, I'm Jayson 👋
 
-> **I've moved to GitLab.**
+Software developer, creative enthusiast, and curious about a little bit of everything.
 
-### 🚚 My active development is now on GitLab
+I enjoy building things, learning new skills, experimenting with technology, and occasionally getting a little too invested in my hobbies.
 
-I’ve moved my projects, experiments, and active development over to GitLab.
+### What I'm into
 
-<div align="center">
+- 💻 **Software development** — Building things, exploring new technologies, and going down interesting technical rabbit holes.
+- 🎨 **Design** — Exploring visual design, typography, layouts, and the intersection of functionality and aesthetics.
+- 🎵 **Music production** — Creating electronic music, experimenting with sound design, and exploring different genres.
+- 🎸 **Guitar** — Playing, learning, and experimenting with different sounds and styles.
+- 🎧 **Audio** — IEMs, headphones, speakers, source gear, acoustics, and the never-ending pursuit of better sound.
+- ☕ **Coffee** — More interested in brewing coffee than actually drinking it.
+- 🏋️ **Weightlifting** — Working on getting stronger, one session at a time.
+- 🎮 **Gaming** — Competitive hero shooters, immersive single-player experiences, and extremist peripherals.
+- 🃏 **TCG collecting** — Pokémon, One Piece, Hololive, it's an investment, I promise...
+- 🇯🇵 **Japan** — Japanese language, culture, and a growing ambition to eventually call it home.
 
-## **→ [github.com → gitlab.com](https://gitlab.com/jsonlee-se)**
+### Currently exploring
 
-**This profile is now mostly an archive.**
-
-</div>
-
+- Building personal software projects.
+- Improving my music production and composition.
+- Learning Japanese.
+- Exploring design and visual communication.
+- Experimenting with digital independence, taking ownership of my data.
+- Exploring self-hosted solutions, and building my own tools and infrastructure.
 ---
 
-### 🗂️ What's here?
-
-Some older repositories may still live here, but **new projects and ongoing development happen on GitLab**.
-
-If you're looking for my current work, contributions, or new projects:
-
-> **→ Head over to GitLab**
-
----
-
-<p align="center">
-  <sub>Thanks for stopping by 👋</sub>
-</p>
+*Curious by nature, always learning something new, rarely sticking to just one hobby, and usually working on too many things at once..*
 
 <!--
 **jsonlee-se/jsonlee-se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
