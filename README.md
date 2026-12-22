@@ -24,6 +24,8 @@ I enjoy building things, learning new skills, experimenting with technology, and
 <a href="#gh-dark-mode-only"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-050505?style=for-the-badge&logo=javascript&logoColor=F7DF1E#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Python" src="https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=3776AB#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Rust" src="https://img.shields.io/badge/Rust-050505?style=for-the-badge&logo=rust&logoColor=DEA584#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Markdown" src="https://img.shields.io/badge/Markdown-050505?style=for-the-badge&logo=markdown&logoColor=FFFFFF#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="JSON" src="https://img.shields.io/badge/JSON-050505?style=for-the-badge&logo=json&logoColor=FFFFFF#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-050505?style=for-the-badge&logo=html5&logoColor=E34F26#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-050505?style=for-the-badge&logo=css3&logoColor=1572B6#gh-dark-mode-only"></a>
 
@@ -38,51 +40,52 @@ I enjoy building things, learning new skills, experimenting with technology, and
 
 <a href="#gh-dark-mode-only"><img alt="Supabase" src="https://img.shields.io/badge/Supabase-050505?style=for-the-badge&logo=supabase&logoColor=3FCF8E#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-050505?style=for-the-badge&logo=postgresql&logoColor=4169E1#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-050505?style=for-the-badge&logo=sqlite&logoColor=003B57#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-050505?style=for-the-badge&logo=rabbitmq&logoColor=FF6600#gh-dark-mode-only"></a>
 
-**Infrastructure & Cloud**
+**Infrastructure, Cloud & Monitoring**
 
+<a href="#gh-dark-mode-only"><img alt="Docker" src="https://img.shields.io/badge/Docker-050505?style=for-the-badge&logo=docker&logoColor=2496ED#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Vercel" src="https://img.shields.io/badge/Vercel-050505?style=for-the-badge&logo=vercel&logoColor=FFFFFF#gh-dark-mode-only"></a>
-<a href="#gh-dark-mode-only"><img alt="AWS" src="https://img.shields.io/badge/AWS-050505?style=for-the-badge&logo=aws&logoColor=FF9900#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-050505?style=for-the-badge&logo=prometheus&logoColor=E6522C#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Grafana" src="https://img.shields.io/badge/Grafana-050505?style=for-the-badge&logo=grafana&logoColor=F46800#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="AWS" src="https://img.shields.io/badge/AWS-050505?style=for-the-badge&logo=amazonaws&logoColor=FF9900#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Azure" src="https://img.shields.io/badge/Azure-050505?style=for-the-badge&logo=microsoftazure&logoColor=0078D4#gh-dark-mode-only"></a>
-<a href="#gh-dark-mode-only"><img alt="Bun" src="https://img.shields.io/badge/Bun-050505?style=for-the-badge&logo=bun&logoColor=F9F1E1#gh-dark-mode-only"></a>
+
+**Services & APIs**
+
+<a href="#gh-dark-mode-only"><img alt="Stripe" src="https://img.shields.io/badge/Stripe-050505?style=for-the-badge&logo=stripe&logoColor=635BFF#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Resend" src="https://img.shields.io/badge/Resend-050505?style=for-the-badge&logo=resend&logoColor=FFFFFF#gh-dark-mode-only"></a>
 
 **Development Tools**
 
 <a href="#gh-dark-mode-only"><img alt="Git" src="https://img.shields.io/badge/Git-050505?style=for-the-badge&logo=git&logoColor=F05032#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Neovim" src="https://img.shields.io/badge/Neovim-050505?style=for-the-badge&logo=neovim&logoColor=57A143#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Ghostty" src="https://img.shields.io/badge/Ghostty-050505?style=for-the-badge&logo=ghostty&logoColor=FFFFFF#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Bun" src="https://img.shields.io/badge/Bun-050505?style=for-the-badge&logo=bun&logoColor=F9F1E1#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="uv" src="https://img.shields.io/badge/uv-050505?style=for-the-badge&logo=uv&logoColor=DE5FE9#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Ruff" src="https://img.shields.io/badge/Ruff-050505?style=for-the-badge&logo=ruff&logoColor=D7FF64#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="ESLint" src="https://img.shields.io/badge/ESLint-050505?style=for-the-badge&logo=eslint&logoColor=4B32C3#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Grok" src="https://img.shields.io/badge/Grok-050505?style=for-the-badge&logo=x&logoColor=FFFFFF#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-050505?style=for-the-badge&logo=anthropic&logoColor=D97757#gh-dark-mode-only"></a>
+
+**Operating Systems**
+
+<a href="#gh-dark-mode-only"><img alt="macOS" src="https://img.shields.io/badge/macOS-050505?style=for-the-badge&logo=apple&logoColor=FFFFFF#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Ubuntu Server" src="https://img.shields.io/badge/Ubuntu_Server-050505?style=for-the-badge&logo=ubuntu&logoColor=E95420#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="SteamOS" src="https://img.shields.io/badge/SteamOS-050505?style=for-the-badge&logo=steam&logoColor=FFFFFF#gh-dark-mode-only"></a>
 
 **Design & Creative**
 
 <a href="#gh-dark-mode-only"><img alt="Figma" src="https://img.shields.io/badge/Figma-050505?style=for-the-badge&logo=figma&logoColor=F24E1E#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="Affinity" src="https://img.shields.io/badge/Affinity-050505?style=for-the-badge&logo=affinity&logoColor=4E9AF1#gh-dark-mode-only"></a>
 <a href="#gh-dark-mode-only"><img alt="Blender" src="https://img.shields.io/badge/Blender-050505?style=for-the-badge&logo=blender&logoColor=E87D0D#gh-dark-mode-only"></a>
 
-<!--
-stuff to add later
+**Daily Drivers & Media**
 
-ghostty
-telegram
-uv
-steamos
-macos
-ubuntu for home servers
-affinity
-tidal
-soundcloud
-ecosia
-markdown
-json
-stripe
-prometheus
-grafana
-resend (mail)
-docker
-sqlite
-
--->
+<a href="#gh-dark-mode-only"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-050505?style=for-the-badge&logo=telegram&logoColor=26A5E4#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="TIDAL" src="https://img.shields.io/badge/TIDAL-050505?style=for-the-badge&logo=tidal&logoColor=FFFFFF#gh-dark-mode-only"></a>
+<a href="#gh-dark-mode-only"><img alt="SoundCloud" src="https://img.shields.io/badge/SoundCloud-050505?style=for-the-badge&logo=soundcloud&logoColor=FF5500#gh-dark-mode-only"></a>
 
 ### Currently exploring
 
