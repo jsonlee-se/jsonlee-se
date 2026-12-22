@@ -1,6 +1,6 @@
 # Hey, I'm Jayson-Lee or json for short :) 👋
 
-Software developer, creative enthusiast, and curious about a little bit of everything.
+Software engineer, creative enthusiast, and curious about a little bit of everything.
 
 I enjoy building things, learning new skills, experimenting with technology, and occasionally getting a little too invested in my hobbies.
 
