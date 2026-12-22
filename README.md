@@ -2,20 +2,20 @@
 
 Software engineer, creative enthusiast, and curious about a little bit of everything.
 
-I enjoy building things, learning new skills, experimenting with technology, and occasionally getting a little too invested in my hobbies.
+I enjoy making stuff, improving my skills, experimenting with more stuff, and occasionally getting a little too invested in my hobbies.
 
 ### What I'm into
 
-- 💻 **Software development** — Building things, exploring new technologies, and going down interesting technical rabbit holes.
-- 🎨 **Design** — Exploring visual design, typography, layouts, and the intersection of functionality and aesthetics.
-- 🎵 **Music production** — Creating electronic music, experimenting with sound design, and exploring different genres.
-- 🎸 **Guitar** — Playing, learning, and experimenting with different sounds and styles.
-- 🎧 **Audio** — IEMs, headphones, speakers, source gear, acoustics, and the never-ending pursuit of better sound.
+- 💻 **Software development** — Building things, over-engineered as per usual.
+- 🎨 **Design** — Exploring visual design, typography, layouts, and the line where functionality and aesthetics meet.
+- 🎵 **Music production** — Creating producer-music, influenced by many genres, and trying to express who I am.
+- 🎸 **Guitar** — Playing, mostly learning, and experimenting with different sounds and styles.
+- 🎧 **Audio** — IEMs, headphones, speakers, source gear, acoustics, don't even talk to me about it I'm based on this one.
 - ☕ **Coffee** — More interested in brewing coffee than actually drinking it.
-- 🏋️ **Weightlifting** — Working on getting stronger, one session at a time.
-- 🎮 **Gaming** — Competitive hero shooters, immersive single-player experiences, and extremist peripherals.
-- 🃏 **TCG collecting** — Pokémon, One Piece, Hololive, it's an investment, I promise...
-- 🇯🇵 **Japan** — Japanese language, culture, and a growing ambition to eventually call it home.
+- 🏋️ **Weightlifting** — A physical reminder that life has ups and downs, trying to keep a net positive in the long-run.
+- 🎮 **Gaming** — Overwatch, Marvel Rivals, Deadlock, story-based games with the occasional "bring-a-friend" stuff.
+- 🃏 **TCG collecting** — One Piece, Pokémon, Hololive, it's an investment, I swear...
+- 🇯🇵 **Japan** — Japanese food, culture, also food, language, don't forget food, and a growing ambition to eventually call it home.
 
 ### Toolbox
 
@@ -93,11 +93,11 @@ I enjoy building things, learning new skills, experimenting with technology, and
 - Improving my music production and composition.
 - Learning Japanese.
 - Exploring design and visual communication.
-- Experimenting with digital independence, taking ownership of my data.
+- Experimenting with digital independence.
 - Exploring self-hosted solutions, and building my own tools and infrastructure.
 ---
 
-*Curious by nature, always learning something new, rarely sticking to just one hobby, and usually working on too many things at once..*
+*Curious by nature, always learning, and usually working on too many things at once..*
 
 <!--
 **jsonlee-se/jsonlee-se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
